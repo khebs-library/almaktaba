@@ -1897,6 +1897,79 @@
    "file": "pdfs/qisas-min-al-gabal-al-muqaddas.pdf",
    "review": false,
    "id": "pdf-004"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "القديس يوحنا ذهبي الفم الكبير",
+   "subtitle": "حياته · أبحاث عنه · مواعظه",
+   "authorIds": [
+    "elias-kouiter"
+   ],
+   "authorRaw": "إعداد: الأب الياس كويتر المخلصي",
+   "volume": "",
+   "series": "",
+   "category": "aba",
+   "notes": "منشورات الرهبانية المخلصية",
+   "file": "pdfs/al-anba-yohanna-zahabi-al-fam.pdf",
+   "review": false,
+   "id": "pdf-005"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "معنى البرية لإنساننا الحاضر",
+   "subtitle": "قراءة معاصرة في سيرة القديس أنطونيوس",
+   "authorIds": [
+    "fadel-sidaros"
+   ],
+   "authorRaw": "الأب فاضل سيداروس اليسوعي",
+   "volume": "",
+   "series": "",
+   "category": "sira",
+   "notes": "دار المشرق، بيروت — الطبعة الثانية ٢٠٠٤",
+   "file": "pdfs/maana-al-barriya.pdf",
+   "review": false,
+   "id": "pdf-006"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "تأملات في الصلب والقيامة والصعود",
+   "subtitle": "",
+   "authorIds": [
+    "yaqub-al-saruji"
+   ],
+   "authorRaw": "القديس مار يعقوب السروجي",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "file": "pdfs/taammulat-al-salib-wal-qiyama-wal-suud.pdf",
+   "review": false,
+   "id": "pdf-007"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "نظرتنا الأرثوذكسية لظاهرة فيروس كورونا",
+   "subtitle": "",
+   "authorIds": [
+    "tadors",
+    "beshoy-beshry"
+   ],
+   "authorRaw": "القمص تادرس يعقوب ملطي والشماس بيشوي بشرى فايز",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "كنيسة الشهيد مار جرجس — سبورتنج، الإسكندرية · ٢٠٢٠",
+   "file": "pdfs/nazratuna-al-orthodoxiya-lifayrus-korona.pdf",
+   "review": false,
+   "id": "pdf-008"
   }
  ]
 }

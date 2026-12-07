@@ -177,6 +177,22 @@ window.LIBRARY = {
   {
    "id": "samuel-rubenson",
    "name": "البروفيسور صموئيل روبنسون"
+  },
+  {
+   "id": "elias-kouiter",
+   "name": "الأب الياس كويتر المخلصي"
+  },
+  {
+   "id": "fadel-sidaros",
+   "name": "الأب فاضل سيداروس اليسوعي"
+  },
+  {
+   "id": "yaqub-al-saruji",
+   "name": "القديس مار يعقوب السروجي"
+  },
+  {
+   "id": "beshoy-beshry",
+   "name": "الشماس بيشوي بشرى فايز"
   }
  ],
  "shelves": [

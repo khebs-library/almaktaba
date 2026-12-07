@@ -790,6 +790,8 @@
     startLibrary();
   }
 
+  window.addEventListener("hashchange", function () { openFromHash(); });
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
