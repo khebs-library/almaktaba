@@ -189,10 +189,6 @@ window.LIBRARY = {
   {
    "id": "yaqub-al-saruji",
    "name": "القديس مار يعقوب السروجي"
-  },
-  {
-   "id": "beshoy-beshry",
-   "name": "الشماس بيشوي بشرى فايز"
   }
  ],
  "shelves": [
@@ -202,6 +198,6 @@ window.LIBRARY = {
   }
  ],
  "admin": {
-  "sha256": "d67965513053f8ef8b10db23ab0aa887cbb5ac682d8a84e331ee6a0bf03d10eb"
+  "sha256": "faff5f86be0ec85ba4dfc94f38c553eccb408330c543ea89a6dd731d416fe8cc"
  }
 };

@@ -80,11 +80,13 @@
       </div>
     </form>
   </details>
-  <p class="credit" id="credit"></p>
   <div class="adminrow">
     <button class="dots" id="adminLink" type="button" aria-label="…">&#8942;</button>
+    <button class="adminout" id="statsBtn" type="button" hidden>إحصائيات المكتبة</button>
     <button class="adminout" id="adminOut" type="button" hidden>خروج</button>
   </div>
+  <p class="credit" id="credit"></p>
+
 </footer>
 
 <div class="sheet" id="sheet" hidden>
@@ -108,8 +110,7 @@
   <div class="adminmodal-backdrop" data-admin-close></div>
   <div class="adminmodal-card" role="dialog" aria-modal="true" aria-label="أرقام المكتبة">
     <button class="sheet-close" type="button" aria-label="إغلاق" data-admin-close>&times;</button>
-    <h2 class="admin-title">أنا اللي عاملة المكتبة</h2>
-    <p class="admin-sub">كلمة السر بتظهر أرقام المكتبة على الجهاز ده بس.</p>
+    <h2 class="admin-title">اكتب هذا لمطور النظام فقط</h2>
     <form id="adminForm" autocomplete="off">
       <label>كلمة السر<input name="p" type="password" required></label>
       <p class="gate-err" id="adminErr" hidden></p>
@@ -118,7 +119,16 @@
   </div>
 </div>
 
-<script src="data.js?v=20261207a"></script>
-<script src="app.js?v=20261207a"></script>
+<div class="adminmodal" id="statsModal" hidden>
+  <div class="adminmodal-backdrop" data-stats-close></div>
+  <div class="adminmodal-card stats-card" role="dialog" aria-modal="true" aria-label="إحصائيات المكتبة">
+    <button class="sheet-close" type="button" aria-label="إغلاق" data-stats-close>&times;</button>
+    <h2 class="admin-title">إحصائيات المكتبة</h2>
+    <div class="stats-body" id="statsBody"></div>
+  </div>
+</div>
+
+<script src="data.js?v=20261207c"></script>
+<script src="app.js?v=20261207c"></script>
 </body>
 </html>

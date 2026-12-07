@@ -710,6 +710,10 @@
 
   function openFromHash() {
     var h = (location.hash || "").replace(/^#/, "");
+    if (h === "stats") {
+      if (state.counts) { openStats(); } else { $("adminModal").hidden = false; }
+      return;
+    }
     var m = h.match(/^(book|read)-(.+)$/);
     if (!m) return;
     var b = state.books.filter(function (x) { return x.id === m[2]; })[0];
@@ -718,8 +722,66 @@
     openBook(b.id);
   }
 
+  function statsHTML() {
+    var all = state.books;
+    var phys = all.filter(function (b) { return !isPdf(b); });
+    var pdfs = all.filter(isPdf);
+    var catPhys = {}, catPdf = {}, shelfCount = {}, authors = {}, noAuthor = 0, local = 0;
+    phys.forEach(function (b) { catPhys[b.category] = (catPhys[b.category] || 0) + 1; });
+    pdfs.forEach(function (b) { catPdf[b.category] = (catPdf[b.category] || 0) + 1; });
+    phys.forEach(function (b) { if (b.shelf) shelfCount[b.shelf] = (shelfCount[b.shelf] || 0) + 1; });
+    all.forEach(function (b) {
+      if (b.local) local++;
+      var ids = b.authorIds || [];
+      if (!ids.length) { noAuthor++; return; }
+      ids.forEach(function (i) { if (AUTHORS[i]) authors[i] = 1; });
+    });
+
+    var cats = DATA.categories.map(function (c) {
+      var n = catPhys[c.id] || 0, p = catPdf[c.id] || 0;
+      if (!n && !p) return "";
+      var val = "<b>" + toAr(n) + "</b>";
+      if (p) val += " <span>+ " + toAr(p) + " PDF</span>";
+      return '<div class="sr"><span class="lbl">' + esc(c.label) + '</span><span class="val">' + val + "</span></div>";
+    }).join("");
+
+    var shelfIds = Object.keys(shelfCount).sort(function (a, b) { return a - b; });
+    var shelves = shelfIds.map(function (id) {
+      return '<div class="sr"><span class="lbl">' + esc(shelfLabel(id)) + '</span><span class="val"><b>' +
+        toAr(shelfCount[id]) + "</b></span></div>";
+    }).join("");
+
+    var total = all.length;
+    return '<div class="stats-top">' +
+        '<div class="st"><b>' + toAr(total) + '</b><span>إجمالي الكتب</span></div>' +
+        '<div class="st"><b>' + toAr(phys.length) + '</b><span>كتب ورقية</span></div>' +
+        '<div class="st"><b>' + toAr(pdfs.length) + '</b><span>كتب PDF</span></div>' +
+      "</div>" +
+      '<div class="stats-block"><h3>الكتب في كل قسم</h3><div class="stats-list">' + cats + "</div></div>" +
+      '<div class="stats-block"><h3>الكتب في كل رف</h3><div class="stats-list">' + shelves +
+        '<div class="sr"><span class="lbl">كتب PDF (من غير رف)</span><span class="val"><b>' + toAr(pdfs.length) + "</b></span></div>" +
+      "</div></div>" +
+      '<div class="stats-block"><h3>المؤلفون</h3><div class="stats-list">' +
+        '<div class="sr"><span class="lbl">مؤلفين عندهم كتب</span><span class="val"><b>' + toAr(Object.keys(authors).length) + "</b></span></div>" +
+        '<div class="sr"><span class="lbl">كتب من غير مؤلف</span><span class="val"><b>' + toAr(noAuthor) + "</b></span></div>" +
+        '<div class="sr"><span class="lbl">كتب مضافة على الجهاز</span><span class="val"><b>' + toAr(local) + "</b></span></div>" +
+      "</div></div>";
+  }
+
+  function openStats() {
+    $("statsBody").innerHTML = statsHTML();
+    $("statsModal").hidden = false;
+    setHash("stats");
+  }
+
+  function closeStats() {
+    $("statsModal").hidden = true;
+    setHash("");
+  }
+
   function syncAdminUI() {
     $("adminOut").hidden = !state.counts;
+    $("statsBtn").hidden = !state.counts;
     $("adminLink").hidden = !!state.counts;
   }
 
@@ -741,6 +803,10 @@
     $("adminModal").addEventListener("click", function (e) {
       if (e.target.hasAttribute("data-admin-close")) closeAdmin();
     });
+    $("statsBtn").addEventListener("click", function () { openStats(); });
+    $("statsModal").addEventListener("click", function (e) {
+      if (e.target.hasAttribute("data-stats-close")) closeStats();
+    });
     $("adminForm").addEventListener("submit", function (e) {
       e.preventDefault();
       var f = e.target;
@@ -760,6 +826,7 @@
           closeAdmin();
           syncAdminUI();
           render();
+          if ((location.hash || "").replace(/^#/, "") === "stats") openStats();
         } else {
           err.textContent = "كلمة السر مش مظبوطة.";
           err.hidden = false;

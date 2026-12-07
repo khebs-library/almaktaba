@@ -240,7 +240,7 @@ body{
 /* ---------- footer ---------- */
 .footer{padding:34px 18px 46px;text-align:center;padding-bottom:calc(46px + 56px)}
 .credit{
-  margin:26px 0 0;
+  text-align:left;margin:26px 0 0;
   color:#8d9a93;font-size:11.5px;letter-spacing:.03em;
   font-weight:400;
 }
@@ -555,3 +555,27 @@ body.locked .footer{display:none!important}
 .masthead::before{display:none}
 .brandlogo{display:block;margin:0 auto;width:96px;height:auto}
 @media (min-width:560px){.brandlogo{width:112px}}
+
+/* ---------- إحصائيات المكتبة (لصاحبة المكتبة بس) ---------- */
+.stats-card{max-width:420px}
+.stats-body{margin-top:14px;display:flex;flex-direction:column;gap:14px}
+.stats-block h3{
+  margin:0 0 8px;font-size:13px;font-weight:600;color:var(--muted);
+  letter-spacing:.01em;
+}
+.stats-top{display:flex;gap:8px;flex-wrap:wrap}
+.stats-top .st{
+  flex:1 1 0;min-width:96px;background:#f6f8f5;border:1px solid var(--line);
+  border-radius:14px;padding:10px 12px;text-align:center;
+}
+.stats-top .st b{display:block;font-size:20px;color:var(--ink);font-weight:700}
+.stats-top .st span{font-size:11.5px;color:var(--muted)}
+.stats-list{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stats-list .sr{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:9px 12px;font-size:13px;background:#fff;
+}
+.stats-list .sr+.sr{border-top:1px solid #eef2ee}
+.stats-list .sr .lbl{color:var(--ink)}
+.stats-list .sr .val{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.stats-list .sr .val b{color:var(--ink);font-weight:700;font-size:14px}
