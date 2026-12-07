@@ -547,3 +547,11 @@ body.locked .footer{display:none!important}
 }
 .dots:hover{color:#9aa79f;background:#eef2ef}
 .dots:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
+
+
+/* ---------- brand ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.masthead{background:#FAF6EC;padding:24px 0 16px}
+.masthead::before{display:none}
+.brandlogo{display:block;margin:0 auto;width:96px;height:auto}
+@media (min-width:560px){.brandlogo{width:112px}}

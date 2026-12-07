@@ -1,6 +1,6 @@
 window.LIBRARY = {
  "site": {
-  "title": "مكتبتي",
+  "title": "Ϧⲏⲃⲥ",
   "owner": "Made by Mariam George Karm"
  },
  "categories": [

@@ -762,7 +762,7 @@
   /* ---------- boot ---------- */
   function boot() {
     $("siteTitle").textContent = SITE_NAME;
-    document.title = SITE_NAME;
+    document.title = SITE_NAME + " — مكتبة كتب قبطية أرثوذكسية";
     $("credit").textContent = CREDIT;
     $("tagline").textContent = "";
     initEvents();
