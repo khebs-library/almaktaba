@@ -120,7 +120,7 @@ window.LIBRARY = {
   },
   {
    "id": "tawadros-ii",
-   "name": "الباب تواضروس الثاني"
+   "name": "البابا تواضروس الثاني"
   },
   {
    "id": "athanasius",
