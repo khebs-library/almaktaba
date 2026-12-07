@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mariamgeorgekarm.github.io/almaktaba/sitemap.xml
