@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f3">
+<title>مكتبتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <h1 id="siteTitle">مكتبتي</h1>
+    <p class="tagline" id="tagline"></p>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap toolbar-in">
+    <div class="searchbox">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+      <input id="q" type="search" inputmode="search" placeholder="ابحث باسم الكتاب أو المؤلف" autocomplete="off" aria-label="بحث">
+      <button id="clearQ" class="clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <nav class="modes topmodes" id="modes" role="tablist" aria-label="الأقسام الرئيسية">
+    <button type="button" class="mode on" data-mode="home" role="tab" aria-selected="true">الرئيسية</button>
+    <button type="button" class="mode" data-mode="authors" role="tab" aria-selected="false">المؤلفون</button>
+    <button type="button" class="mode" data-mode="pdf" role="tab" aria-selected="false">كتب PDF</button>
+  </nav>
+
+  <section id="homeView" class="home" aria-label="نظرة عامة"></section>
+
+  <div id="viewHead" class="viewhead" hidden></div>
+  <nav class="chips" id="chips" aria-label="الأقسام" hidden></nav>
+  <section id="bookView" class="grid" aria-label="الكتب" hidden></section>
+  <section id="authorView" class="authors" aria-label="المؤلفون" hidden></section>
+  <p class="empty" id="empty" hidden>مفيش نتايج مطابقة.</p>
+</main>
+
+<footer class="wrap footer">
+  <details class="addbox" id="addbox">
+    <summary>إضافة كتاب</summary>
+    <form id="addForm" class="addform">
+      <p class="hint">الكتاب بيتحفظ في المتصفح على جهازك بس.</p>
+      <label>العنوان<input name="title" required></label>
+      <label>المؤلف<input name="author"></label>
+      <div class="row2">
+        <label>القسم<select name="category" id="catSelect"></select></label>
+        <label>الرف<input name="shelf" type="number" min="1" step="1" value="1"></label>
+      </div>
+      <div class="row2">
+        <label>الرقم (اختياري)<input name="number" inputmode="numeric"></label>
+        <label>الجزء (اختياري)<input name="volume"></label>
+      </div>
+      <label>ملاحظات<input name="notes"></label>
+      <div class="addactions">
+        <button type="submit" class="primary">حفظ الكتاب</button>
+        <span id="addMsg" class="msg"></span>
+      </div>
+    </form>
+  </details>
+  <p class="credit" id="credit"></p>
+  <div class="adminrow">
+    <button class="dots" id="adminLink" type="button" aria-label="…">&#8942;</button>
+    <button class="adminout" id="adminOut" type="button" hidden>خروج</button>
+  </div>
+</footer>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="sheet-close" type="button" aria-label="إغلاق" data-close>&times;</button>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div class="reader" id="reader" hidden>
+  <div class="reader-bar">
+    <button class="reader-close" type="button" aria-label="إغلاق" data-rclose>&times;</button>
+    <div class="reader-title" id="readerTitle"></div>
+    <div class="reader-pages" id="readerPages"></div>
+  </div>
+  <div class="reader-body" id="readerBody" oncontextmenu="return false"></div>
+</div>
+
+<div class="adminmodal" id="adminModal" hidden>
+  <div class="adminmodal-backdrop" data-admin-close></div>
+  <div class="adminmodal-card" role="dialog" aria-modal="true" aria-label="أرقام المكتبة">
+    <button class="sheet-close" type="button" aria-label="إغلاق" data-admin-close>&times;</button>
+    <h2 class="admin-title">أنا اللي عاملة المكتبة</h2>
+    <p class="admin-sub">كلمة السر بتظهر أرقام المكتبة على الجهاز ده بس.</p>
+    <form id="adminForm" autocomplete="off">
+      <label>كلمة السر<input name="p" type="password" required></label>
+      <p class="gate-err" id="adminErr" hidden></p>
+      <button class="primary" type="submit">دخول</button>
+    </form>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

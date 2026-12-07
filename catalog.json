@@ -1,0 +1,1850 @@
+{
+ "books": [
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "خدمة الخلاص",
+   "subtitle": "",
+   "authorIds": [
+    "tadors"
+   ],
+   "authorRaw": "أبونا تادرس يعقوب",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-001"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "استحالة تحريف الكتاب المقدس",
+   "subtitle": "",
+   "authorIds": [
+    "markos-aziz"
+   ],
+   "authorRaw": "القمص مرقس عزيز خليل",
+   "volume": "",
+   "series": "",
+   "category": "difaiyat",
+   "notes": "",
+   "review": false,
+   "id": "s1-002"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الصوم الكبير",
+   "subtitle": "",
+   "authorIds": [
+    "bishoy-wadie"
+   ],
+   "authorRaw": "القمص بيشوي وديع",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-003"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اللاهوت الروحي",
+   "subtitle": "",
+   "authorIds": [
+    "bishoy-wadie"
+   ],
+   "authorRaw": "القمص بيشوي وديع",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-004"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "صهيون في المسيحية والتاريخ ج٣",
+   "subtitle": "",
+   "authorIds": [
+    "iskandar-louka"
+   ],
+   "authorRaw": "د اسكندر القمص لوقا اسكندر",
+   "volume": "ج٣",
+   "series": "",
+   "category": "tarikh",
+   "notes": "",
+   "review": false,
+   "id": "s1-005"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الايمان في المسيحية",
+   "subtitle": "",
+   "authorIds": [
+    "iskandar-louka"
+   ],
+   "authorRaw": "د اسكندر القمص لوقا اسكندر",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-006"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "وكان الكلمة اللة",
+   "subtitle": "",
+   "authorIds": [
+    "sidarous"
+   ],
+   "authorRaw": "القمص سيداروس عبد المسيح",
+   "volume": "جزء ١، جزء ٢",
+   "series": "",
+   "category": "aqida",
+   "notes": "مذكوران معًا: جزء ١ وجزء ٢",
+   "review": true,
+   "id": "s1-007"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الدليل الوحيد للحياة الأبدية",
+   "subtitle": "",
+   "authorIds": [
+    "emil-nasr"
+   ],
+   "authorRaw": "الاغنسطس إميل نصر اللة الصيفي",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-008"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "هل الكتاب المقدس من عند الله؟ واين هي مخطوطاتة؟",
+   "subtitle": "",
+   "authorIds": [
+    "markos-aziz"
+   ],
+   "authorRaw": "القمص مرقس عزيز خليل",
+   "volume": "",
+   "series": "",
+   "category": "difaiyat",
+   "notes": "",
+   "review": false,
+   "id": "s1-009"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "أبوكريفا العهد الجديد جزء اول",
+   "subtitle": "",
+   "authorIds": [
+    "abdelmasih-basit"
+   ],
+   "authorRaw": "القس عبد المسيح بسيط ابو الخير",
+   "volume": "جزء اول",
+   "series": "",
+   "category": "difaiyat",
+   "notes": "",
+   "review": false,
+   "id": "s1-010"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "شهود يهوه",
+   "subtitle": "",
+   "authorIds": [
+    "abdelmasih-basit"
+   ],
+   "authorRaw": "القس عبد المسيح بسيط ابو الخير",
+   "volume": "",
+   "series": "",
+   "category": "ikhtilaf",
+   "notes": "",
+   "review": false,
+   "id": "s1-011"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "المجئ الثاني",
+   "subtitle": "",
+   "authorIds": [
+    "abdelmasih-basit"
+   ],
+   "authorRaw": "القس عبد المسيح بسيط ابو الخير",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-012"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "١٥٥ سؤال وجواب من كتب التقليد اليهودي",
+   "subtitle": "",
+   "authorIds": [
+    "mikhael-maksy"
+   ],
+   "authorRaw": "الارشدياكون ميخائيل مكسي إسكندر",
+   "volume": "",
+   "series": "",
+   "category": "tarikh",
+   "notes": "",
+   "review": false,
+   "id": "s1-013"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "يسوع المصلوب",
+   "subtitle": "",
+   "authorIds": [
+    "mansi-yohanna"
+   ],
+   "authorRaw": "القس منسي يوحنا",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-014"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الخلافات العقائدية مع الكنيسة البروتستانية ج١",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "صليب كبيش",
+   "volume": "ج١",
+   "series": "",
+   "category": "ikhtilaf",
+   "notes": "",
+   "review": false,
+   "id": "s1-015"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الخلافات العقائدية مع الكنيسة الكاثوليكية ج٢",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "القمص صليب كبيش",
+   "volume": "ج٢",
+   "series": "",
+   "category": "ikhtilaf",
+   "notes": "",
+   "review": false,
+   "id": "s1-016"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الملائكه",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "القمص صليب كبيش",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-017"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مذكرات في اللاهوت الرعوي",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "القمص صليب كبيش",
+   "volume": "ج١",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-018"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مذكرات في اللاهوت الرعوي ج٢",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "القمص صليب كبيش",
+   "volume": "ج٢",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-019"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مذكرات في التوبة ومبادئها العلمية",
+   "subtitle": "",
+   "authorIds": [
+    "salib-kabish"
+   ],
+   "authorRaw": "القمص صليب كبيش",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-020"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "٦٠ سؤال عن الروح القدس",
+   "subtitle": "",
+   "authorIds": [
+    "mikhael-maksy"
+   ],
+   "authorRaw": "د ميخائيل مكسي إسكندر",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-021"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "المسيح في سر الافخارستيا",
+   "subtitle": "",
+   "authorIds": [
+    "tadors"
+   ],
+   "authorRaw": "القمص تادرس يعقوب ملطي",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-022"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الذبيحة الإلهية والتحول في سر الافخارستيا",
+   "subtitle": "",
+   "authorIds": [
+    "mikhail-girgis-salib"
+   ],
+   "authorRaw": "القمص ميخائيل جرجس صليب",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-023"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دليل الطقوس الكنسية على مدار السنة التوتية",
+   "subtitle": "",
+   "authorIds": [
+    "seryan-monks"
+   ],
+   "authorRaw": "اباء دير السريان",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-024"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اسرار الكنيسه السبعة",
+   "subtitle": "",
+   "authorIds": [
+    "habib-girgis"
+   ],
+   "authorRaw": "الارشدياكون حبيب جرجس",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-025"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "روحانية طقس القداس في الكنيسة القبطية الأرثوذكسية",
+   "subtitle": "",
+   "authorIds": [
+    "mattaous"
+   ],
+   "authorRaw": "الانبا متاؤس الاسقف العام",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-026"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سر العمودية",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "كتاب الأعمدة السبعة",
+   "category": "taqs",
+   "notes": "واحد من أربعة كتب في «كتاب الأعمدة السبعة»",
+   "review": false,
+   "id": "s1-027"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سر الميرون",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "كتاب الأعمدة السبعة",
+   "category": "taqs",
+   "notes": "واحد من أربعة كتب في «كتاب الأعمدة السبعة»",
+   "review": false,
+   "id": "s1-028"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سر التوبة أو سر الاعتراف",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "كتاب الأعمدة السبعة",
+   "category": "taqs",
+   "notes": "واحد من أربعة كتب في «كتاب الأعمدة السبعة»",
+   "review": false,
+   "id": "s1-029"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سر الزيجة",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "كتاب الأعمدة السبعة",
+   "category": "taqs",
+   "notes": "واحد من أربعة كتب في «كتاب الأعمدة السبعة»",
+   "review": false,
+   "id": "s1-030"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "روحانية استخدام المياة في الكنيسة القبطية الأرثوذكسية",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-031"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الانوار في الكنيسة",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-032"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات في اللاهوت الطقسي",
+   "subtitle": "",
+   "authorIds": [
+    "arsenious"
+   ],
+   "authorRaw": "القمص ارسانيوس عوض شحاتة",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "كتبت بعدها «الثلاثة» ثم اسم المؤلف، فتُنسب الثلاثة إليه",
+   "review": false,
+   "id": "s1-033"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اليك اخي الشماس",
+   "subtitle": "",
+   "authorIds": [
+    "malak-fathallah"
+   ],
+   "authorRaw": "الايبودياكون ملاك فتح الله",
+   "volume": "",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-034"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الملائكه",
+   "subtitle": "",
+   "authorIds": [
+    "nabil-elia",
+    "gamal-george"
+   ],
+   "authorRaw": "دياكون نبيل إيليا و ايبيدياكون جمال چورچ",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-035"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "هذا إيماني",
+   "subtitle": "",
+   "authorIds": [
+    "tawadros-ii"
+   ],
+   "authorRaw": "الباب تواضروس الثاني",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-036"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تجسد الكلمة",
+   "subtitle": "",
+   "authorIds": [
+    "athanasius"
+   ],
+   "authorRaw": "البابا اثناسيوس الرسولي",
+   "volume": "",
+   "series": "",
+   "category": "aba",
+   "notes": "",
+   "review": false,
+   "id": "s1-037"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الارسوذوكية قانون ايمان لكل العصور",
+   "subtitle": "",
+   "authorIds": [
+    "antony-coniaris"
+   ],
+   "authorRaw": "الأب انتوني م.كونيارس",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-038"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "حل مشاكل الكتاب المقدس",
+   "subtitle": "",
+   "authorIds": [
+    "mansi-yohanna"
+   ],
+   "authorRaw": "القس منسي يوحنا",
+   "volume": "",
+   "series": "",
+   "category": "difaiyat",
+   "notes": "",
+   "review": false,
+   "id": "s1-039"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "أعيادنا السيدية الصغري السبعة",
+   "subtitle": "",
+   "authorIds": [
+    "ghregorious"
+   ],
+   "authorRaw": "الانبا اغريغوريوس الاسقف العام",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-040"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "عيد البشارة ج١",
+   "subtitle": "",
+   "authorIds": [
+    "benyamin"
+   ],
+   "authorRaw": "الانبا بنيامين",
+   "volume": "ج١",
+   "series": "الاعياد السيدية",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-041"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اعياد التجسد الإلهي",
+   "subtitle": "",
+   "authorIds": [
+    "benyamin"
+   ],
+   "authorRaw": "الانبا بنيامين",
+   "volume": "ج٢",
+   "series": "الاعياد السيدية",
+   "category": "taqs",
+   "notes": "مذكور معها: ميلاد، ختان، دخول للهيكل",
+   "review": false,
+   "id": "s1-042"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اعياد الظهور الإلهي ج٣",
+   "subtitle": "",
+   "authorIds": [
+    "benyamin"
+   ],
+   "authorRaw": "الانبا بنيامين",
+   "volume": "ج٣",
+   "series": "الاعياد السيدية",
+   "category": "taqs",
+   "notes": "عدد الكتب المذكور ٣، والسطور أربعة",
+   "review": false,
+   "id": "s1-043"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "القيامة قوتها ..افراحها",
+   "subtitle": "",
+   "authorIds": [
+    "benyamin"
+   ],
+   "authorRaw": "الانبا بنيامين",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-044"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "هروب العائلة المقدسة من بيت لحم الي مصر والعودة",
+   "subtitle": "",
+   "authorIds": [
+    "philips-anba-bishoy"
+   ],
+   "authorRaw": "الراهب القس فيلبس الأنبا بيشوي",
+   "volume": "",
+   "series": "",
+   "category": "tarikh",
+   "notes": "",
+   "review": false,
+   "id": "s1-045"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الآلئ النفيسة في شرح طقوس ومعتقدات الكنيسة",
+   "subtitle": "",
+   "authorIds": [
+    "youhanna-salama"
+   ],
+   "authorRaw": "القمص يوحنا سلامة",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-046"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الكاهن",
+   "subtitle": "",
+   "authorIds": [
+    "bimen",
+    "youssef-as3ad"
+   ],
+   "authorRaw": "الأنبا بيمن و القمص يوسف اسعد",
+   "volume": "",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-047"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "هل ولد المسيح الدجال",
+   "subtitle": "",
+   "authorIds": [
+    "magdy-sadeq"
+   ],
+   "authorRaw": "مجدي صادق",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-048"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "بستان الروح ج١",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الانبا يوأنس اسقف الغربية",
+   "volume": "ج١",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-049"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "بستان الروح ج٢",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "ج٢",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-050"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "بستان الروح ج٣",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "ج٣",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-051"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الاستشهاد في المسيحيه",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "tarikh",
+   "notes": "",
+   "review": false,
+   "id": "s1-052"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "باقات عطرة من سير الأباء القديسين",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "sira",
+   "notes": "",
+   "review": false,
+   "id": "s1-053"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الكنيسة في عصر الرسل",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "tarikh",
+   "notes": "",
+   "review": false,
+   "id": "s1-054"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "المسيحيه والصليب",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-055"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "ايماننا الأقدس",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-056"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "عقيدة المسيحين في المسيح",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الأنبا يوأنس اسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-057"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في سفر أعمال الرسل",
+   "subtitle": "",
+   "authorIds": [
+    "youannas-gharbia"
+   ],
+   "authorRaw": "الانبا يوأنس أسقف الغربية",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-058"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "حياة التوبة والنقاوة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-059"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الإنسان الروحي",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-060"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الحروب الروحية",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-061"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "حروب الشياطين",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-062"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الرجاء",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-063"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "من هو الإنسان",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-064"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الروح القدس وعملة فينا",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-065"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "ثمر الروح",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-066"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اللاهوت المقارن",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ikhtilaf",
+   "notes": "",
+   "review": false,
+   "id": "s1-067"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "طبيعة المسيح",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-068"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الكهنوت",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-069"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "كيف ابدأ عاما جديدا",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-070"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "من وحي الميلاد",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-071"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في اسبوع الالام",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-072"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "لماذا القيامة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-073"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مقدمة مبسطة في الأناجيل الأربعة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-074"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في العظة على الجبل",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-075"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في أمثال السيد المسيح",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-076"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في حياة القديسين يعقوب و يوسف",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-077"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات تأملات في حياة داود النبي",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "tafsir",
+   "notes": "مكتوبة «تأملات تأملات» (تكرار)",
+   "review": true,
+   "id": "s1-078"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "تأملات في حياة القديس انطونيوس",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "sira",
+   "notes": "",
+   "review": false,
+   "id": "s1-079"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الخلاص في المفهوم الأرثوذكسي",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-080"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الوصايا العشر",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-081"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الوصايا الأربع الأربع الأولى",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "مكتوبة «الأربع الأربع الأولى» (تكرار)",
+   "review": true,
+   "id": "s1-082"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الوصايا العشر اكرم أباك وأمك",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "مكتوبة على سطرين: «الوصايا العشر» ثم «اكرم أباك وأمك»",
+   "review": true,
+   "id": "s1-083"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الوصايا العشر لا تقتل",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-084"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الوصايا العشر الوصايا الأربع الأخيرة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-085"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس",
+   "subtitle": "الأسئلة الروحية",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-086"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس",
+   "subtitle": "أسئلة خاصه بالكتاب المقدس",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "سنوات مع اسئله الناس",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-087"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء الاول",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء الأول",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-088"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء الثاني",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء الثاني",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-089"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء الرابع",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء الرابع",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-090"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء الخامس",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء الخامس",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-091"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء الثامن",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء الثامن",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-092"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء التاسع",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء التاسع",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-093"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "سنوات مع اسئله الناس الجزء العاشر",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "الجزء العاشر",
+   "series": "سنوات مع اسئله الناس",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-094"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "انطلاق الروح",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-095"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اداب الحضور الي الكنيسة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-096"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مسابقة في الكتاب المقدس ج٢",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "ج٢",
+   "series": "",
+   "category": "tafsir",
+   "notes": "",
+   "review": false,
+   "id": "s1-097"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مسابقات في العقيدة واللاهوت ج٤",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "ج٤",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-098"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اللة وكفي",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-099"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "مثالية وروحانية الصلاة بالأجبية",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "taqs",
+   "notes": "",
+   "review": false,
+   "id": "s1-100"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "قانون الايمان",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "aqida",
+   "notes": "",
+   "review": false,
+   "id": "s1-101"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "الخدمة الروحية والخادم الروحي",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-102"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "التلمذة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "edad",
+   "notes": "",
+   "review": false,
+   "id": "s1-103"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "خبرات في الحياة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-104"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "اليقظة الروحية",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-105"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "النعمة",
+   "subtitle": "",
+   "authorIds": [
+    "shenouda"
+   ],
+   "authorRaw": "كتب البابا شنوده",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-106"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات كتابية",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-107"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات عقيدية",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-108"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات طقسية",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-109"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات تاريخيه",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-110"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات روحية",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-111"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات تربوية",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-112"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "دراسات في تنمية المهارات",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "كتب إعداد خدام",
+   "volume": "",
+   "series": "كتب إعداد خدام",
+   "category": "edad",
+   "notes": "لم يُذكر لها مؤلف في القائمة",
+   "review": true,
+   "id": "s1-113"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "في عالم الروح",
+   "subtitle": "",
+   "authorIds": [
+    "ghregorious"
+   ],
+   "authorRaw": "الأنبا اغريغوريوس",
+   "volume": "",
+   "series": "",
+   "category": "ruhiya",
+   "notes": "",
+   "review": false,
+   "id": "s1-114"
+  },
+  {
+   "shelf": 1,
+   "number": "",
+   "title": "السيرة الذاتية للأنبا اغريغوريوس",
+   "subtitle": "",
+   "authorIds": [
+    "ghregorious"
+   ],
+   "authorRaw": "الأنبا اغريغوريوس",
+   "volume": "",
+   "series": "",
+   "category": "sira",
+   "notes": "",
+   "review": false,
+   "id": "s1-115"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "الاعتراف يجددني... فكيف أعترف؟",
+   "subtitle": "",
+   "authorIds": [
+    "yohanna-baki"
+   ],
+   "authorRaw": "القمص يوحنا باقي",
+   "volume": "",
+   "series": "سلسلة كتب التوبة — الكتاب الثاني",
+   "category": "ruhiya",
+   "notes": "كنيسة مارمرقس القبطية الأرثوذكسية بمصر الجديدة",
+   "file": "pdfs/al-eteraf-yugaddedni.pdf",
+   "review": false,
+   "id": "pdf-001"
+  }
+ ]
+}
