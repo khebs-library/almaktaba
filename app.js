@@ -50,6 +50,9 @@
     });
   }
   function isPdf(b) { return b.type === "pdf"; }
+  function setHash(h) {
+    try { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); } catch (e) {}
+  }
   function shelfLabel(id) { return "رف " + toAr(id); }
   function authorNames(b) {
     return (b.authorIds || []).map(function (id) { return AUTHORS[id] || ""; }).filter(Boolean);
@@ -409,6 +412,7 @@
     $("sheetBody").innerHTML = html;
     $("sheet").hidden = false;
     document.body.style.overflow = "hidden";
+    setHash("book-" + id);
 
     var sb = $("sheetBody").querySelector("[data-sheet-author]");
     if (sb) sb.addEventListener("click", function () {
@@ -426,6 +430,7 @@
   function closeSheet() {
     $("sheet").hidden = true;
     document.body.style.overflow = "";
+    setHash("");
   }
 
   function borrow(b) {
@@ -470,6 +475,7 @@
     $("readerBody").innerHTML = "";
     $("readerPages").textContent = "";
     document.body.style.overflow = "";
+    setHash("");
   }
   function openReader(b) {
     if (!b.file) return;
@@ -478,6 +484,7 @@
     $("readerPages").textContent = "";
     $("reader").hidden = false;
     document.body.style.overflow = "hidden";
+    setHash("read-" + b.id);
     var body = $("readerBody");
     body.innerHTML = '<p class="rload">بيتم تحميل الكتاب…</p>';
     body.scrollTop = 0;
@@ -694,11 +701,21 @@
   function startLibrary() {
     loadCatalog()
       .then(function () { return loadLocal(); })
-      .then(function () { render(); })
+      .then(function () { render(); openFromHash(); })
       .catch(function () {
         $("empty").textContent = "مش عارفين نحمّل الكتب دلوقتي. جرّب تحديث الصفحة.";
         $("empty").hidden = false;
       });
+  }
+
+  function openFromHash() {
+    var h = (location.hash || "").replace(/^#/, "");
+    var m = h.match(/^(book|read)-(.+)$/);
+    if (!m) return;
+    var b = state.books.filter(function (x) { return x.id === m[2]; })[0];
+    if (!b) return;
+    if (m[1] === "read" && isPdf(b)) { openReader(b); return; }
+    openBook(b.id);
   }
 
   function syncAdminUI() {

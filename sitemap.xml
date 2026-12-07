@@ -10,4 +10,19 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://khebs-library.github.io/almaktaba/pdfs/salat-yasoua.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khebs-library.github.io/almaktaba/pdfs/ruhaniyat-al-anba-antonios.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://khebs-library.github.io/almaktaba/pdfs/qisas-min-al-gabal-al-muqaddas.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

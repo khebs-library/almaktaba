@@ -169,6 +169,14 @@ window.LIBRARY = {
   {
    "id": "yohanna-baki",
    "name": "القمص يوحنا باقي"
+  },
+  {
+   "id": "olga-rojnega",
+   "name": "أولغا روجنيغا"
+  },
+  {
+   "id": "samuel-rubenson",
+   "name": "البروفيسور صموئيل روبنسون"
   }
  ],
  "shelves": [

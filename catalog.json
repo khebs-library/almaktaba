@@ -1845,6 +1845,58 @@
    "file": "pdfs/al-eteraf-yugaddedni.pdf",
    "review": false,
    "id": "pdf-001"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "صلاة يسوع",
+   "subtitle": "",
+   "authorIds": [
+    "olga-rojnega"
+   ],
+   "authorRaw": "أولغا روجنيغا",
+   "volume": "",
+   "series": "سلسلة الأدب الروحي الأرثوذكسي — الكتاب الأول",
+   "category": "ruhiya",
+   "notes": "ترجمة: عامر هلسا · الجبل للنشر والتوزيع",
+   "file": "pdfs/salat-yasoua.pdf",
+   "review": false,
+   "id": "pdf-002"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "روحانية القديس أنطونيوس",
+   "subtitle": "",
+   "authorIds": [
+    "samuel-rubenson"
+   ],
+   "authorRaw": "البروفيسور صموئيل روبنسون",
+   "volume": "",
+   "series": "أبحاث لاهوتية",
+   "category": "sira",
+   "notes": "أستاذ بجامعة لوند بالسويد",
+   "file": "pdfs/ruhaniyat-al-anba-antonios.pdf",
+   "review": false,
+   "id": "pdf-003"
+  },
+  {
+   "type": "pdf",
+   "shelf": null,
+   "number": "",
+   "title": "قصص من الجبل المقدس",
+   "subtitle": "",
+   "authorIds": [],
+   "authorRaw": "",
+   "volume": "",
+   "series": "سلسلة الأدب الروحي الأرثوذكسي — الكتاب الثاني",
+   "category": "ruhiya",
+   "notes": "ترجمة: عامر هلسا · الجبل للنشر والتوزيع",
+   "file": "pdfs/qisas-min-al-gabal-al-muqaddas.pdf",
+   "review": false,
+   "id": "pdf-004"
   }
  ]
 }
