@@ -85,14 +85,16 @@
   function alignDots(holder, credit) {
     try {
       if (!holder || !credit) return;
-      var rg = document.createRange(); rg.selectNodeContents(credit); var cr = rg.getBoundingClientRect();
+      var rg = document.createRange(); rg.selectNodeContents(credit);
+      var cr = rg.getBoundingClientRect();
       if (!cr.width) return;
-      holder.style.direction = "ltr";
-      holder.style.width = Math.ceil(cr.width) + "px";
-      holder.style.marginLeft = "0px";
-      var hl = holder.getBoundingClientRect().left;
-      holder.style.marginLeft = Math.round(cr.left - hl) + "px";
-      holder.style.marginTop = "6px";
+      var w = Math.ceil(cr.width);
+      var cur = parseFloat(holder.style.marginLeft) || 0;
+      var hl = holder.getBoundingClientRect().left - cur;
+      var want = Math.round(cr.left - hl);
+      if (holder.style.direction !== "ltr") holder.style.direction = "ltr";
+      if (holder.style.width !== w + "px") holder.style.width = w + "px";
+      if (Math.abs(want - cur) > 1) holder.style.marginLeft = want + "px";
     } catch (e) {}
   }
 
