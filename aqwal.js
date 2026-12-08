@@ -257,7 +257,7 @@
       "</nav>" +
       '<div class="q-body">' +
         (state.tab === "themes" ? themesHTML() : state.tab === "saints" ? saintsHTML() : favsHTML()) +
-      "</div>" + infoHTML();
+      "</div>";
   }
 
   function wrapLines(ctx, text, maxW) {
@@ -521,10 +521,34 @@
       b.addEventListener("click", open);
       row.appendChild(b);
     }
+    if (!DVIEW) {
+      var host2 = document.querySelector("main.wrap") || document.querySelector("main") || document.body;
+      var sec2 = document.createElement("section");
+      sec2.id = "dorarView"; sec2.className = "aqwal";
+      sec2.setAttribute("aria-label", DORAR_NAME);
+      sec2.hidden = true;
+      host2.appendChild(sec2);
+      DVIEW = sec2;
+      DVIEW.addEventListener("click", function (e) {
+        var t;
+        if (e.target.closest("[data-dorar-close]")) { closeDorar(); return; }
+        if (e.target.closest("[data-dorar-back]")) { dstate.id = null; renderDorar(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+        if ((t = e.target.closest("[data-dorar]"))) { dstate.id = t.getAttribute("data-dorar"); renderDorar(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+      });
+    }
+    if (row && !row.querySelector('[data-sec="dorar"]')) {
+      var b3 = document.createElement("button");
+      b3.type = "button"; b3.className = "sec-card"; b3.setAttribute("data-sec", "dorar");
+      b3.style.gridColumn = "1 / -1";
+      b3.innerHTML = '<span class="sec-n">' + esc(DORAR_NAME) + '</span><span class="sec-s">\u0643\u0644\u0645\u0627\u062a \u0648\u0645\u0639\u0627\u0646\u064a \u0645\u0646 \u0627\u0644\u0622\u0628\u0627\u0621</span>';
+      b3.addEventListener("click", openDorar);
+      row.appendChild(b3);
+    }
   }
 
   function open() {
     if (window.WAAZ && window.WAAZ.isOpen && window.WAAZ.isOpen()) window.WAAZ.close();
+    if (DVIEW && !DVIEW.hidden) closeDorar();
     mount();
     document.body.classList.add("in-section");
     VIEW.hidden = false;
@@ -551,6 +575,65 @@
     return LOADING;
   }
 
+  /* ===== دُرر: قسم مستقل ===== */
+  var DORAR_NAME = "\u062f\u064f\u0631\u0631";
+  var DVIEW = null;
+  var dstate = { id: null };
+
+  function dorarItems() { return (DATA && DATA.info) || []; }
+
+  function dorarListHTML() {
+    var list = dorarItems();
+    if (!list.length) return '<p class="q-empty">\u0644\u0633\u0647 \u0645\u0641\u064a\u0634.</p>';
+    return list.map(function (x) {
+      return '<button class="q-info-card" type="button" data-dorar="' + esc(x.id) + '">' +
+        '<span class="q-info-t">' + esc(x.title || "") + "</span>" +
+        (x.subtype ? '<span class="q-info-s">' + esc(x.subtype) + "</span>" : "") +
+      "</button>";
+    }).join("");
+  }
+
+  function dorarReadHTML() {
+    var x = dorarItems().filter(function (i) { return i.id === dstate.id; })[0];
+    if (!x) return dorarListHTML();
+    var body = String(x.text || "").split("\n").map(function (l) {
+      return l.trim() ? "<p>" + esc(l) + "</p>" : "";
+    }).join("");
+    return '<button class="backbtn q-back2" type="button" data-dorar-back><span aria-hidden="true">\u2192</span> ' + esc(DORAR_NAME) + "</button>" +
+      '<h3 class="q-stitle">' + esc(x.title || "") + "</h3>" +
+      (x.subtype ? '<p class="q-sub" style="margin:0 0 14px">' + esc(x.subtype) + "</p>" : "") +
+      '<article class="q-read">' + body + "</article>";
+  }
+
+  function renderDorar() {
+    if (!DVIEW) return;
+    if (!DATA) { DVIEW.innerHTML = '<p class="q-load">\u0628\u064a\u062a\u0645 \u0627\u0644\u062a\u062d\u0645\u064a\u0644\u2026</p>'; return; }
+    DVIEW.innerHTML = '<div class="q-head"><button class="backbtn" type="button" data-dorar-close><span aria-hidden="true">\u2192</span> \u0631\u062c\u0648\u0639</button></div>' +
+      (dstate.id ? "" : '<h2 class="q-title">' + esc(DORAR_NAME) + '</h2><p class="q-sub">\u0643\u0644\u0645\u0627\u062a \u0648\u0645\u0639\u0627\u0646\u064a \u0645\u0646 \u0627\u0644\u0622\u0628\u0627\u0621</p>') +
+      dorarReadHTML();
+  }
+
+  function openDorar() {
+    if (window.WAAZ && window.WAAZ.isOpen && window.WAAZ.isOpen()) window.WAAZ.close();
+    if (VIEW && !VIEW.hidden) close();
+    mount();
+    if (!DVIEW) return;
+    document.body.classList.add("in-section");
+    DVIEW.hidden = false;
+    dstate.id = null;
+    renderDorar();
+    if (!DATA) load().then(function () { if (DVIEW && !DVIEW.hidden) renderDorar(); });
+    if (location.hash !== "#dorar") { try { history.replaceState(null, "", "#dorar"); } catch (e) {} }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function closeDorar() {
+    document.body.classList.remove("in-section");
+    if (DVIEW) DVIEW.hidden = true;
+    if (location.hash === "#dorar") { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   window.AQWAL = {
     isOpen: function () { return !!(VIEW && !VIEW.hidden); },
     close: close,
@@ -562,6 +645,7 @@
     mount();
     load();
     if ((location.hash || "").indexOf("#aqwal") === 0) open();
+    if ((location.hash || "").indexOf("#dorar") === 0) openDorar();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
