@@ -600,7 +600,7 @@
     var x = dorarItems().filter(function (i) { return i.id === dstate.id; })[0];
     if (!x) return dorarListHTML();
     var body = String(x.text || "").split("\n").map(function (l) {
-      return l.trim() ? "<p>" + esc(l) + "</p>" : "";
+      return l.trim() ? "<p>" + esc(l).replace(/\*([^*\n]+)\*/g, "<strong>$1</strong>") + "</p>" : "";
     }).join("");
     return '<button class="backbtn q-back2" type="button" data-dorar-back><span aria-hidden="true">\u2192</span> ' + esc(DORAR_NAME) + "</button>" +
       '<h3 class="q-stitle">' + esc(x.title || "") + "</h3>" +
