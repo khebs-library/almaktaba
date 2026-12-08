@@ -6,7 +6,7 @@
   var DATA = null, LOADING = null, VIEW = null;
   var FAV_KEY = "aqwal_favs";
   var MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
-  var state = { tab: "themes", theme: "all", saint: null, revealed: {} };
+  var state = { tab: "themes", theme: "all", saint: null, revealed: {}, info: null };
   var shareData = null;
   var STYLES = ["gold", "icon"];
   var shareStyle = "gold";
@@ -64,6 +64,13 @@
     ".q-lit{margin-top:26px;background:linear-gradient(160deg,#f3f7f3,#faf6ee);border:1px solid #e3e9e3;border-radius:18px;padding:18px}",
     ".q-lit h3{margin:0 0 8px;font-size:13px;font-weight:600;color:#6c7a73}",
     ".q-lit p{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:15px;line-height:1.95;color:#1d2622}",
+    ".q-info{margin-top:26px}",
+    ".q-info-h{margin:0 0 10px;font-size:13px;font-weight:600;color:#6c7a73}",
+    ".q-info-card{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:right;background:linear-gradient(135deg,#f8f2e6 0%,#f1f6f2 100%);border:1px solid #e6e0cf;border-radius:16px;padding:14px 16px;font:inherit;cursor:pointer;margin:0 0 8px}",
+    ".q-info-t{font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:15.5px;font-weight:600;color:#1d2622}",
+    ".q-info-s{flex:none;font-size:11.5px;color:#2f6f60;background:#e4efea;border-radius:999px;padding:3px 10px}",
+    ".q-read{background:#fff;border:1px solid #e3e9e3;border-radius:18px;padding:18px 16px}",
+    ".q-read p{margin:0 0 12px;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:16px;line-height:2.05;color:#1d2622;white-space:pre-wrap;word-break:break-word}",
     ".q-share{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px}",
     ".q-share-back{position:absolute;inset:0;background:rgba(23,32,28,.45)}",
     ".q-share-card{position:relative;background:#fff;border-radius:20px;padding:14px;max-width:400px;width:100%;text-align:center;box-shadow:0 2px 6px rgba(29,38,34,.05),0 14px 28px -18px rgba(29,38,34,.22)}",
@@ -207,11 +214,29 @@
     return '<div class="q-list">' + list.map(cardHTML).join("") + "</div>";
   }
 
-  function litHTML() {
-    var l = (DATA && DATA.liturgical) || [];
-    if (!l.length) return "";
-    return '<section class="q-lit"><h3>معلومة طقسية</h3>' +
-      l.map(function (x) { return "<p>" + esc(x.text) + "</p>"; }).join("") + "</section>";
+  function infoHTML() {
+    var list = (DATA && DATA.info) || [];
+    if (!list.length) return "";
+    return '<section class="q-info"><h3 class="q-info-h">\u0645\u0639\u0644\u0648\u0645\u0627\u062a</h3>' +
+      list.map(function (x) {
+        return '<button class="q-info-card" type="button" data-info="' + esc(x.id) + '">' +
+          '<span class="q-info-t">' + esc(x.title || "") + "</span>" +
+          (x.subtype ? '<span class="q-info-s">' + esc(x.subtype) + "</span>" : "") +
+        "</button>";
+      }).join("") + "</section>";
+  }
+
+  function infoReadHTML() {
+    var list = (DATA && DATA.info) || [];
+    var x = list.filter(function (i) { return i.id === state.info; })[0];
+    if (!x) return infoHTML();
+    var body = String(x.text || "").split("\n").map(function (l) {
+      return l.trim() ? "<p>" + esc(l) + "</p>" : "";
+    }).join("");
+    return '<button class="backbtn q-back2" type="button" data-info-back><span aria-hidden="true">\u2192</span> \u0645\u0639\u0644\u0648\u0645\u0627\u062a</button>' +
+      '<h3 class="q-stitle">' + esc(x.title || "") + "</h3>" +
+      (x.subtype ? '<p class="q-sub" style="margin:0 0 14px">' + esc(x.subtype) + "</p>" : "") +
+      '<article class="q-read">' + body + "</article>";
   }
 
   function render() {
@@ -231,7 +256,7 @@
       "</nav>" +
       '<div class="q-body">' +
         (state.tab === "themes" ? themesHTML() : state.tab === "saints" ? saintsHTML() : favsHTML()) +
-      "</div>" + litHTML();
+      "</div>" + infoHTML();
   }
 
   function wrapLines(ctx, text, maxW) {
@@ -416,6 +441,8 @@
     var t;
     if (e.target.closest("[data-aq-back]")) { close(); return; }
     if (e.target.closest("[data-saints-back]")) { state.saint = null; render(); return; }
+    if (e.target.closest("[data-info-back]")) { state.info = null; render(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    if ((t = e.target.closest("[data-info]"))) { state.info = t.getAttribute("data-info"); render(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     if ((t = e.target.closest("[data-tab]"))) { state.tab = t.getAttribute("data-tab"); state.saint = null; render(); return; }
     if ((t = e.target.closest("[data-theme]"))) { state.theme = t.getAttribute("data-theme"); render(); return; }
     if ((t = e.target.closest("[data-saint]"))) { state.saint = t.getAttribute("data-saint"); render(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
