@@ -57,6 +57,10 @@
     ".q-saint{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:right;background:#fff;border:1px solid #e3e9e3;border-radius:14px;padding:14px 16px;font:inherit;cursor:pointer;box-shadow:0 1px 2px rgba(29,38,34,.05)}",
     ".q-saint:hover{border-color:#d8e2db}",
     ".q-saint .n{font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:16px;font-weight:600;color:#1d2622}",
+    ".q-saint-hero{position:relative;margin:0 0 16px;border-radius:18px;overflow:hidden;border:1px solid #e6e0cf;background:#f6efe0}",
+    ".q-saint-hero .ph{display:block;width:100%;height:172px;object-fit:cover;object-position:center 20%;opacity:.42;filter:saturate(.92)}",
+    ".q-saint-hero .tt{position:absolute;inset:auto 0 0 0;padding:16px 16px 12px;background:linear-gradient(to top,rgba(250,246,236,.97),rgba(250,246,236,.6) 58%,rgba(250,246,236,0))}",
+    ".q-saint-hero .tt h3{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:20px;font-weight:700;color:#1d2622}",
     ".q-lit{margin-top:26px;background:linear-gradient(160deg,#f3f7f3,#faf6ee);border:1px solid #e3e9e3;border-radius:18px;padding:18px}",
     ".q-lit h3{margin:0 0 8px;font-size:13px;font-weight:600;color:#6c7a73}",
     ".q-lit p{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:15px;line-height:1.95;color:#1d2622}",
@@ -177,8 +181,11 @@
     if (state.saint) {
       var st = saint(state.saint);
       var mine = sayings().filter(function (s) { return s.saintId === state.saint; });
+      var head = (st && st.img)
+        ? '<div class="q-saint-hero"><img class="ph" alt="" src="' + esc(st.img) + '"><div class="tt"><h3>' + esc(st.name) + "</h3></div></div>"
+        : '<h3 class="q-stitle">' + esc(st ? st.name : "") + "</h3>";
       return '<button class="backbtn q-back2" type="button" data-saints-back><span aria-hidden="true">→</span> كل القديسين</button>' +
-        '<h3 class="q-stitle">' + esc(st ? st.name : "") + "</h3>" +
+        head +
         (mine.length ? '<div class="q-list">' + mine.map(cardHTML).join("") + "</div>" : '<p class="q-empty">لسه مفيش أقوال.</p>');
     }
     var ids = [], seen = {};
