@@ -29,6 +29,7 @@
     ".q-back2{margin:0 0 14px}",
     ".q-stitle{margin:0 0 14px;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:21px;font-weight:700;color:#2f6f60}",
     ".q-feature{background:linear-gradient(160deg,#fbf7ee 0%,#f2f6f2 100%);border:1px solid #e8e2d3;border-radius:22px;padding:26px 20px 18px;margin:0 0 22px;box-shadow:0 2px 6px rgba(29,38,34,.05),0 14px 28px -18px rgba(29,38,34,.22);text-align:center}",
+    ".lamp{width:15px;height:15px;flex:none;vertical-align:-2px;margin-inline-start:6px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.8}",
     ".q-kicker{margin:0 0 14px;font-size:11.5px;color:#a08a5f;letter-spacing:.02em}",
     ".q-ftext{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:18px;line-height:2.05;color:#1d2622;font-weight:500}",
     ".q-ffoot{margin-top:20px;display:flex;flex-direction:column;align-items:center;gap:12px}",
@@ -87,6 +88,7 @@
   ].join("");
 
   function $(id) { return document.getElementById(id); }
+  var LAMP = "<svg class=\"lamp\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.6 14.2c0-2.7 3.8-4.9 8.4-4.9s8.4 2.2 8.4 4.9-3.8 4.9-8.4 4.9-8.4-2.2-8.4-4.9z\"/><path d=\"M20.4 13.2l2.2-1.4\"/><path d=\"M12 7.4c1.3-1.4 1.3-2.9 0-4.2-1.3 1.3-1.3 2.8 0 4.2z\"/><path d=\"M3.6 14.4c-1.3.5-1.9 1.5-1.9 2.5\"/></svg>";
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -146,11 +148,11 @@
     if (!s) return "";
     var rev = !!state.revealed[s.id];
     return '<section class="q-feature">' +
-      '<p class="q-kicker">أحدث قول</p>' +
+      '<p class="q-kicker">قول اليوم</p>' +
       '<p class="q-ftext">' + esc(s.text) + "</p>" +
       '<div class="q-ffoot">' +
         '<button class="q-who' + (rev ? " on" : "") + '" type="button" data-reveal="' + esc(s.id) + '" aria-expanded="' + (rev ? "true" : "false") + '">' +
-          (rev ? esc(attribution(s)) : "مين قالها؟") +
+          (rev ? LAMP + esc(attribution(s)) : "مين قالها؟") +
         "</button>" +
         (rev && s.source ? '<p class="q-src">' + esc(s.source) + "</p>" : "") +
         actsHTML(s) +
@@ -164,7 +166,7 @@
       '<p class="q-text">' + esc(s.text) + "</p>" +
       '<div class="q-foot">' +
         '<div class="q-by">' +
-          '<span class="q-name">' + esc(attribution(s)) + "</span>" +
+          '<span class="q-name">' + LAMP + esc(attribution(s)) + "</span>" +
           (th ? '<span class="q-theme">' + esc(th) + "</span>" : "") +
         "</div>" + actsHTML(s) +
       "</div>" +
@@ -190,8 +192,8 @@
       var st = saint(state.saint);
       var mine = sayings().filter(function (s) { return s.saintId === state.saint; });
       var head = (st && st.img)
-        ? '<div class="q-saint-hero"><img class="ph" alt="" src="' + esc(st.img) + '"><div class="tt"><h3>' + esc(st.name) + "</h3></div></div>"
-        : '<h3 class="q-stitle">' + esc(st ? st.name : "") + "</h3>";
+        ? '<div class="q-saint-hero"><img class="ph" alt="" src="' + esc(st.img) + '"><div class="tt"><h3>' + LAMP + esc(st.name) + "</h3></div></div>"
+        : '<h3 class="q-stitle">' + LAMP + esc(st ? st.name : "") + "</h3>";
       return '<button class="backbtn q-back2" type="button" data-saints-back><span aria-hidden="true">→</span> كل القديسين</button>' +
         head +
         (mine.length ? '<div class="q-list">' + mine.map(cardHTML).join("") + "</div>" : '<p class="q-empty">لسه مفيش أقوال.</p>');
@@ -205,7 +207,7 @@
     if (!ids.length) return '<p class="q-empty">لسه مفيش أقوال.</p>';
     return '<div class="q-saints">' + ids.map(function (id) {
       var st = saint(id);
-      return '<button class="q-saint" type="button" data-saint="' + esc(id) + '"><span class="n">' + esc(st ? st.name : "") + "</span></button>";
+      return '<button class="q-saint" type="button" data-saint="' + esc(id) + '"><span class="n">' + LAMP + esc(st ? st.name : "") + "</span></button>";
     }).join("") + "</div>";
   }
 
