@@ -59,7 +59,7 @@
     ".q-saint:hover{border-color:#d8e2db}",
     ".q-saint .n{font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:16px;font-weight:600;color:#1d2622}",
     ".q-saint-hero{position:relative;margin:0 0 16px;border-radius:18px;overflow:hidden;border:1px solid #e6e0cf;background:#f6efe0}",
-    ".q-saint-hero .ph{display:block;width:100%;height:172px;object-fit:cover;object-position:center 20%;opacity:.42;filter:saturate(.92)}",
+    ".q-saint-hero .ph{display:block;width:100%;height:172px;object-fit:cover;object-position:center 36%;opacity:.42;filter:saturate(.92)}",
     ".q-saint-hero .tt{position:absolute;inset:auto 0 0 0;padding:16px 16px 12px;background:linear-gradient(to top,rgba(250,246,236,.97),rgba(250,246,236,.6) 58%,rgba(250,246,236,0))}",
     ".q-saint-hero .tt h3{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:20px;font-weight:700;color:#1d2622}",
     ".q-lit{margin-top:26px;background:linear-gradient(160deg,#f3f7f3,#faf6ee);border:1px solid #e3e9e3;border-radius:18px;padding:18px}",
