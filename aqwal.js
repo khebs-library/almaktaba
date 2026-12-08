@@ -576,9 +576,10 @@
   }
 
   /* ===== دُرر: قسم مستقل ===== */
-  var DORAR_NAME = "\u062f\u064f\u0631\u0631";
+  var DORAR_NAME = "\u0645\u0639\u0644\u0648\u0645\u0629 \u0641\u064a \u062b\u0627\u0646\u064a\u0629";
   var DVIEW = null;
   var dstate = { id: null };
+  var _dorarTitle = "";
 
   function dorarItems() { return (DATA && DATA.info) || []; }
 
@@ -621,6 +622,8 @@
     document.body.classList.add("in-section");
     DVIEW.hidden = false;
     dstate.id = null;
+    if (!_dorarTitle) _dorarTitle = document.title;
+    document.title = DORAR_NAME + " \u2014 \u0645\u0643\u062a\u0628\u062a\u064a";
     renderDorar();
     if (!DATA) load().then(function () { if (DVIEW && !DVIEW.hidden) renderDorar(); });
     if (location.hash !== "#dorar") { try { history.replaceState(null, "", "#dorar"); } catch (e) {} }
@@ -630,6 +633,7 @@
   function closeDorar() {
     document.body.classList.remove("in-section");
     if (DVIEW) DVIEW.hidden = true;
+    if (_dorarTitle) { document.title = _dorarTitle; _dorarTitle = ""; }
     if (location.hash === "#dorar") { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
