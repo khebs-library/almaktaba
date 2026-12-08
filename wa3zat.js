@@ -18,6 +18,7 @@
     ".w-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 12px}",
     ".w-title{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;font-size:26px;font-weight:700;line-height:1.35}",
     ".w-sub{margin:6px 0 18px;color:#6c7a73;font-size:13.5px}",
+    ".lamp{width:15px;height:15px;flex:none;vertical-align:-2px;margin-inline-start:6px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.8}",
     ".w-load{color:#6c7a73;font-size:14px;padding:24px 0}",
     ".w-empty{margin:0;padding:26px 10px;text-align:center;color:#6c7a73;font-size:13.5px;line-height:1.9}",
     ".w-back2{margin:0 0 14px}",
@@ -45,6 +46,7 @@
   ].join("");
 
   function $(id) { return document.getElementById(id); }
+  var LAMP = "<svg class=\"lamp\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.6 14.2c0-2.7 3.8-4.9 8.4-4.9s8.4 2.2 8.4 4.9-3.8 4.9-8.4 4.9-8.4-2.2-8.4-4.9z\"/><path d=\"M20.4 13.2l2.2-1.4\"/><path d=\"M12 7.4c1.3-1.4 1.3-2.9 0-4.2-1.3 1.3-1.3 2.8 0 4.2z\"/><path d=\"M3.6 14.4c-1.3.5-1.9 1.5-1.9 2.5\"/></svg>";
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -131,7 +133,7 @@
     return '<div class="w-list">' + list.map(function (p) {
       var n = sermonsOf(p.id).length;
       return '<button class="w-preacher" type="button" data-preacher="' + esc(p.id) + '">' +
-        "<span><span class=\"w-pname\">" + esc(p.name) + "</span>" +
+        "<span><span class=\"w-pname\">" + LAMP + esc(p.name) + "</span>" +
         '<span class="w-pmeta">' + (n ? toAr(n) + (n === 1 ? " عظة" : " عظات") : "لسه مفيش") + "</span></span>" +
       "</button>";
     }).join("") + "</div>";
@@ -150,7 +152,7 @@
         }).join("")
       : '<p class="w-empty">لسه مفيش وعظات.</p>';
     return '<button class="backbtn w-back2" type="button" data-wa3z-back><span aria-hidden="true">→</span> كل الوعظات</button>' +
-      '<h3 class="w-title" style="font-size:22px;margin:0 0 14px">' + esc(p.name) + "</h3>" +
+      '<h3 class="w-title" style="font-size:22px;margin:0 0 14px">' + LAMP + esc(p.name) + "</h3>" +
       '<div class="w-list">' + cards + "</div>";
   }
 
