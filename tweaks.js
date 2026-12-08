@@ -63,6 +63,7 @@
         var f0 = document.querySelector("footer");
         if (h0 && f0 && f0.lastElementChild !== h0) f0.appendChild(h0);
         if (h0 && dots.parentElement !== h0) h0.appendChild(dots);
+        alignDots(h0, credit);
         return;
       }
       var footer = document.querySelector("footer");
@@ -71,12 +72,27 @@
         holder = document.createElement("div");
         holder.id = "dotsHolder";
       }
-      holder.style.cssText = "display:block;width:100%;text-align:center;margin:10px 0 0;clear:both";
+      holder.style.cssText = "display:block;width:100%;text-align:center;margin:6px 0 0;clear:both";
       dots.style.display = "inline-flex";
       dots.style.margin = "0 auto";
       holder.appendChild(dots);
       if (footer && footer.lastElementChild !== holder) footer.appendChild(holder);
       dots.setAttribute("data-moved", "1");
+      alignDots(holder, credit);
+    } catch (e) {}
+  }
+
+  function alignDots(holder, credit) {
+    try {
+      if (!holder || !credit) return;
+      var cr = credit.getBoundingClientRect();
+      if (!cr.width) return;
+      holder.style.direction = "ltr";
+      holder.style.width = Math.ceil(cr.width) + "px";
+      holder.style.marginLeft = "0px";
+      var hl = holder.getBoundingClientRect().left;
+      holder.style.marginLeft = Math.round(cr.left - hl) + "px";
+      holder.style.marginTop = "6px";
     } catch (e) {}
   }
 
