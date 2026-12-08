@@ -88,13 +88,11 @@
       var rg = document.createRange(); rg.selectNodeContents(credit);
       var cr = rg.getBoundingClientRect();
       if (!cr.width) return;
-      var w = Math.ceil(cr.width);
-      var cur = parseFloat(holder.style.marginLeft) || 0;
-      var hl = holder.getBoundingClientRect().left - cur;
-      var want = Math.round(cr.left - hl);
-      if (holder.style.direction !== "ltr") holder.style.direction = "ltr";
-      if (holder.style.width !== w + "px") holder.style.width = w + "px";
-      if (Math.abs(want - cur) > 1) holder.style.marginLeft = want + "px";
+      var w = Math.ceil(cr.width) + "px";
+      if (holder.getAttribute("data-w") !== w) {
+        holder.setAttribute("data-w", w);
+        holder.style.cssText = "display:block;direction:ltr;text-align:center;clear:both;margin:6px auto 0 0;width:" + w;
+      }
     } catch (e) {}
   }
 
