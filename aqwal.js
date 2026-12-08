@@ -8,7 +8,8 @@
   var MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
   var state = { tab: "themes", theme: "all", saint: null, revealed: {}, info: null };
   var shareData = null;
-  var STYLES = ["gold", "icon"];
+  var STYLES = ["gold", "icon", "candle"];
+  var STYLE_NAMES = { gold: "\u0630\u0647\u0628\u064a", icon: "\u0623\u064a\u0642\u0648\u0646\u0629", candle: "\u0643\u0646\u064a\u0633\u0629" };
   var shareStyle = "gold";
 
   var CSS = [
@@ -321,6 +322,34 @@
     ctx.stroke();
   }
 
+  function drawCandle(ctx, W, H) {
+    var g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#2b2c34"); g.addColorStop(.45, "#232028"); g.addColorStop(1, "#15141a");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    var rg = ctx.createRadialGradient(W * .5, H * .88, 40, W * .5, H * .88, W * .85);
+    rg.addColorStop(0, "rgba(242,185,94,.42)"); rg.addColorStop(.5, "rgba(226,160,70,.15)"); rg.addColorStop(1, "rgba(226,160,70,0)");
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+    var arches = [86, W - 86 - 250];
+    for (var a = 0; a < arches.length; a++) {
+      var ax = arches[a], aw = 250, ay = 140, ah = H - 250;
+      ctx.strokeStyle = "rgba(226,196,140,.26)"; ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(ax, ay + ah);
+      ctx.lineTo(ax, ay + aw / 2);
+      ctx.quadraticCurveTo(ax, ay, ax + aw / 2, ay);
+      ctx.quadraticCurveTo(ax + aw, ay, ax + aw, ay + aw / 2);
+      ctx.lineTo(ax + aw, ay + ah);
+      ctx.stroke();
+    }
+    for (var i = 0; i < 9; i++) {
+      var cx2 = 118 + i * 108, cy2 = H - 150 - (i % 3) * 24;
+      var fg = ctx.createRadialGradient(cx2, cy2, 1, cx2, cy2, 28);
+      fg.addColorStop(0, "rgba(255,228,164,.95)"); fg.addColorStop(1, "rgba(255,200,110,0)");
+      ctx.fillStyle = fg;
+      ctx.beginPath(); ctx.arc(cx2, cy2, 28, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
   function compose(s, style) {
     style = style || shareStyle;
     return new Promise(function (resolve, reject) {
@@ -330,9 +359,11 @@
       var ctx = c.getContext("2d");
       if (!ctx) { reject(new Error("canvas")); return; }
       function paint() {
-        if (style === "icon") drawIcon(ctx, W, H); else drawGold(ctx, W, H);
-        var ink = style === "icon" ? "#f6edda" : "#6b4f18";
-        var nameInk = style === "icon" ? "#d8b56d" : "#a9843c";
+        if (style === "icon") drawIcon(ctx, W, H);
+        else if (style === "candle") drawCandle(ctx, W, H);
+        else drawGold(ctx, W, H);
+        var ink = style === "icon" ? "#f6edda" : style === "candle" ? "#f6d79b" : "#6b4f18";
+        var nameInk = style === "icon" ? "#d8b56d" : style === "candle" ? "#e2bb79" : "#a9843c";
         var maxW = style === "icon" ? W - 470 : W - 240;
         var cx = style === "icon" ? W - 92 : W / 2;
         if ("direction" in ctx) ctx.direction = "rtl";
@@ -403,7 +434,7 @@
     closeShare();
     var chips = STYLES.map(function (st) {
       return '<button class="q-style' + (st === shareStyle ? " on" : "") + '" type="button" data-style="' + st + '">' +
-        (st === "gold" ? "ذهبي" : "أيقونة") + "</button>";
+        STYLE_NAMES[st] + "</button>";
     }).join("");
     var w = document.createElement("div");
     w.className = "q-share"; w.id = "qShare";
