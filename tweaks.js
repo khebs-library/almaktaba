@@ -83,8 +83,7 @@
 
   function boot() {
     apply();
-    var tries = 0;
-    var t = setInterval(function () { apply(); if (++tries > 20) clearInterval(t); }, 400);
+    setInterval(function () { apply(); }, 1200);
     try {
       document.addEventListener("click", function () { setTimeout(apply, 60); }, true);
       var mo = new MutationObserver(function () { apply(); });
