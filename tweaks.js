@@ -73,11 +73,28 @@
     } catch (e) {}
   }
 
+  function fixCredit() {
+    try {
+      var footer = document.querySelector("footer");
+      if (!footer) return;
+      var all = Array.prototype.slice.call(footer.querySelectorAll("*"));
+      for (var i = 0; i < all.length; i++) {
+        var el = all[i];
+        if (el.children.length) continue;
+        var t = el.textContent || "";
+        if (t.indexOf("Made by") === -1) continue;
+        var fixed = t.replace(/(Made by\s*)+/g, "Made by ").replace(/\s+/g, " ").trim();
+        if (fixed !== t.trim()) el.textContent = fixed;
+      }
+    } catch (e) {}
+  }
+
   function apply() {
     try {
       var block = addBlock();
       if (block) block.style.display = isDev() ? "" : "none";
       moveDots();
+      fixCredit();
     } catch (e) {}
   }
 
