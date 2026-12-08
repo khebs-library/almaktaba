@@ -85,7 +85,7 @@
   function alignDots(holder, credit) {
     try {
       if (!holder || !credit) return;
-      var cr = credit.getBoundingClientRect();
+      var rg = document.createRange(); rg.selectNodeContents(credit); var cr = rg.getBoundingClientRect();
       if (!cr.width) return;
       holder.style.direction = "ltr";
       holder.style.width = Math.ceil(cr.width) + "px";
