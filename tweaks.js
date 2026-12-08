@@ -4,13 +4,18 @@
 (function () {
   "use strict";
 
+  function vis(el) {
+    try { if (el && el.checkVisibility) return el.checkVisibility(); } catch (e) {}
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  }
+
   function isDev() {
     try {
       if (document.body && /(^|\s)(admin|dev|devmode)(\s|$)/.test(document.body.className || "")) return true;
-      var out = document.getElementById("adminOut");
-      if (out && out.offsetParent !== null && getComputedStyle(out).display !== "none") return true;
-      var stats = document.getElementById("statsBtn");
-      if (stats && stats.offsetParent !== null && getComputedStyle(stats).display !== "none") return true;
+      if (vis(document.getElementById("adminOut"))) return true;
+      if (vis(document.getElementById("statsBtn"))) return true;
     } catch (e) {}
     return false;
   }
