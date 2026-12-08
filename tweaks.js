@@ -19,14 +19,14 @@
     try {
       var footer = document.querySelector("footer");
       if (!footer) return null;
-      var all = Array.prototype.slice.call(footer.querySelectorAll("button, label, div, p, a, span"));
+      var all = Array.prototype.slice.call(footer.querySelectorAll("details, summary, button, label, div, p, a, span"));
       for (var i = 0; i < all.length; i++) {
         var el = all[i];
         var t = (el.textContent || "").replace(/\s+/g, " ").trim();
         if (t.indexOf("إضافة كتاب") === -1) continue;
         if (/Made by Mariam/.test(t)) continue;
         if (t.length > 220) continue;
-        var box = el.closest("form, section, div") || el;
+        var box = el.closest("details.addbox, form, section, div") || el;
         if (box && /Made by Mariam/.test(box.textContent || "")) box = el;
         return box || el;
       }
@@ -60,6 +60,8 @@
       var holder = document.createElement("div");
       holder.id = "dotsHolder";
       holder.style.cssText = "display:block;width:100%;text-align:center;margin:10px 0 2px";
+      dots.style.display = "inline-flex";
+      dots.style.margin = "0 auto";
       holder.appendChild(dots);
       credit.parentNode.insertBefore(holder, credit.nextSibling);
       dots.setAttribute("data-moved", "1");
