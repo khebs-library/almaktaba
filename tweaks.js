@@ -59,16 +59,23 @@
       var credit = creditEl();
       if (!dots || !credit || !credit.parentNode) return;
       if (dots.getAttribute("data-moved") === "1") {
-        if (credit.nextElementSibling !== dots) credit.parentNode.insertBefore(dots, credit.nextSibling);
+        var h0 = document.getElementById("dotsHolder");
+        var f0 = document.querySelector("footer");
+        if (h0 && f0 && f0.lastElementChild !== h0) f0.appendChild(h0);
+        if (h0 && dots.parentElement !== h0) h0.appendChild(dots);
         return;
       }
-      var holder = document.createElement("div");
-      holder.id = "dotsHolder";
-      holder.style.cssText = "display:block;width:100%;text-align:center;margin:10px 0 2px";
+      var footer = document.querySelector("footer");
+      var holder = document.getElementById("dotsHolder");
+      if (!holder) {
+        holder = document.createElement("div");
+        holder.id = "dotsHolder";
+      }
+      holder.style.cssText = "display:block;width:100%;text-align:center;margin:10px 0 0;clear:both";
       dots.style.display = "inline-flex";
       dots.style.margin = "0 auto";
       holder.appendChild(dots);
-      credit.parentNode.insertBefore(holder, credit.nextSibling);
+      if (footer && footer.lastElementChild !== holder) footer.appendChild(holder);
       dots.setAttribute("data-moved", "1");
     } catch (e) {}
   }
@@ -89,12 +96,28 @@
     } catch (e) {}
   }
 
+  function homeOnly() {
+    try {
+      var footer = document.querySelector("footer");
+      if (!footer) return;
+      var home = document.getElementById("homeView");
+      var other = ["authorView", "bookView"].some(function (id) {
+        var el = document.getElementById(id);
+        return el && vis(el);
+      });
+      var inSection = /(^|\s)in-section(\s|$)/.test(document.body.className || "");
+      var show = (!home || vis(home)) && !other && !inSection;
+      footer.style.display = show ? "" : "none";
+    } catch (e) {}
+  }
+
   function apply() {
     try {
       var block = addBlock();
       if (block) block.style.display = isDev() ? "" : "none";
       moveDots();
       fixCredit();
+      homeOnly();
     } catch (e) {}
   }
 
